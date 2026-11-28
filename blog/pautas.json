@@ -71,9 +71,13 @@
   },
   {
     "id": 8,
-    "status": "pendente",
+    "status": "publicado",
     "tema": "Escova modelada e finalização profissional: como fazer o efeito de salão durar mais dias",
-    "keyword": "escova e hidratacao funcionarios bh"
+    "keyword": "escova e hidratacao funcionarios bh",
+    "slug": "escova-modelada-duradoura-efeito-salao",
+    "titulo": "O Segredo da Escova Modelada Duradoura com Brilho de Salão",
+    "resumo": "Para fazer a escova modelada durar dias, o segredo começa na preparação da fibra com higienização precisa e hidratação profunda. O uso correto de protetores térmicos associado à proteção mecânica ao dormir, como fronhas de seda, preserva o polimento, a curvatura e o balanço natural dos fios.",
+    "data": "2026-11-28"
   },
   {
     "id": 9,
