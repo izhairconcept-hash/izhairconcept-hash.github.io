@@ -81,9 +81,13 @@
   },
   {
     "id": 9,
-    "status": "pendente",
+    "status": "publicado",
     "tema": "Cuidados com cabelos loiros e platinados: como evitar o amarelado e manter o brilho",
-    "keyword": "salao especialista em loiros bh"
+    "keyword": "salao especialista em loiros bh",
+    "slug": "loiro-impecavel-como-evitar-o-amarelado-e-manter-o-brilho",
+    "titulo": "Loiro Impecável: Como Evitar o Amarelado e Manter o Brilho",
+    "resumo": "Para evitar o amarelado e manter o brilho dos cabelos loiros e platinados, é fundamental alternar o uso moderado de matizadores com um cronograma capilar focado em nutrição e reconstrução. A proteção térmica diária e a selagem cuticular preservam os pigmentos frios e protegem a fibra contra a oxidação.",
+    "data": "2026-12-02"
   },
   {
     "id": 10,
