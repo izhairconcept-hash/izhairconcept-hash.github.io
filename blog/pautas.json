@@ -98,5 +98,15 @@
     "titulo": "Alívio e Elegância: Benefícios do Spa dos Pés e Podologia",
     "resumo": "O spa dos pés e a podologia estética combinam saúde e bem-estar, aliviando a tensão de quem passa horas em pé ou de salto alto. Esse cuidado profundo remove calosidades, hidrata intensamente a pele e melhora a circulação sanguínea, devolvendo o conforto, a leveza e a beleza estética a cada passo.",
     "data": "2026-12-04"
+  },
+  {
+    "id": 11,
+    "status": "publicado",
+    "tema": "Acidificação Capilar: O Ritual Essencial para Equilibrar o pH e Selar a Cutícula dos Fios",
+    "keyword": "acidificacao capilar",
+    "slug": "acidificacao-capilar-segredo-ph-equilibrado-fios-selados",
+    "titulo": "Acidificação Capilar: O Segredo do pH Equilibrado e Fios Selados",
+    "resumo": "A acidificação capilar é um tratamento intensivo que reequilibra o pH dos fios após processos químicos ou agressões diárias. Ao selar as cutículas, o procedimento combate a porosidade, retém a hidratação profunda por mais tempo e devolve o brilho espelhado e a sedosidade aos cabelos.",
+    "data": "2026-12-08"
   }
 ]
