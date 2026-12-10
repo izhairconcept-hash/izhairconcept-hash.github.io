@@ -252,10 +252,19 @@ function atualizarIndiceESitemap(pautas) {
     "description": "Guias práticos de mechas, loiros, tricologia, tratamentos capilares e unhas em Belo Horizonte.",
     "inLanguage": "pt-BR",
     "publisher": {
-      "@type": "BeautySalon",
+      "@type": ["BeautySalon", "HairSalon"],
       "@id": "${DOMAIN}/#salon",
       "name": "IZ Hair Concept by Izabella Miranda",
-      "url": "${DOMAIN}/"
+      "url": "${DOMAIN}/",
+      "telephone": "+55-31-99255-5714",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Piauí, 1285 - Funcionários",
+        "addressLocality": "Belo Horizonte",
+        "addressRegion": "MG",
+        "postalCode": "30150-323",
+        "addressCountry": "BR"
+      }
     }
   }
   </script>
