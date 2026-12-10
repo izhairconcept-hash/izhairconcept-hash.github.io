@@ -137,6 +137,7 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Mechas, Loiros e Morena Iluminada",
+                "url": "https://izhairconcept.com.br/mechas-loiros-bh/",
                 "description": "Mechas personalizadas, loiros saudáveis, balayage, ombré hair, morena iluminada e correção de cor com proteção tricológica da fibra capilar."
               }
             },
@@ -144,8 +145,9 @@
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Coloração Artística e Ruivos",
-                "description": "Coloração global, design de cor e tons ruivos personalizados com diagnóstico prévio dos fios."
+                "name": "Morena Iluminada e Balayage",
+                "url": "https://izhairconcept.com.br/morena-iluminada-bh/",
+                "description": "Morena iluminada personalizada em tons mel, avelã, caramelo e doce de leite com baixa manutenção e diagnóstico prévio dos fios."
               }
             },
             {
@@ -153,6 +155,7 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Tricologia e Diagnóstico Capilar",
+                "url": "https://izhairconcept.com.br/tricologia-bh/",
                 "description": "Avaliação científica do couro cabeludo e da fibra capilar, protocolos para queda, oleosidade, porosidade e recuperação pós-química."
               }
             },
@@ -161,6 +164,7 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Tratamentos Capilares e Cronograma",
+                "url": "https://izhairconcept.com.br/tricologia-bh/",
                 "description": "Hidratação profunda, nutrição, reconstrução, acidificação capilar e alinhamento térmico sem formol."
               }
             },
@@ -169,6 +173,7 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Corte Feminino e Finalização",
+                "url": "https://izhairconcept.com.br/#servicos",
                 "description": "Corte feminino personalizado, escova modelada e finalização de longa duração."
               }
             },
@@ -177,6 +182,7 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Maquiagem Profissional",
+                "url": "https://izhairconcept.com.br/maquiagem-bh/",
                 "description": "Maquiagem social para eventos, ensaios, festas e noivas com acabamento sofisticado."
               }
             },
@@ -185,6 +191,7 @@
               "itemOffered": {
                 "@type": "Service",
                 "name": "Unhas em Gel, Blindagem e Spa dos Pés",
+                "url": "https://izhairconcept.com.br/unhas-em-gel-bh/",
                 "description": "Alongamento em gel e fibra de vidro, esmaltação em gel, blindagem de unhas naturais, manicure, pedicure e spa dos pés."
               }
             }
@@ -698,6 +705,23 @@
       border-bottom: 1px solid var(--gold-light);
       padding-bottom: 4px;
     }
+    .servico-links {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    .servico-link {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--charcoal);
+      text-decoration: none;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 2px;
+      transition: color 0.2s;
+    }
+    .servico-link:hover { color: var(--gold-dark); }
 
     /* ============================================================
         TRICOLOGIA
@@ -1118,24 +1142,37 @@
             <h3 class="servico-name">Mechas, Loiros &amp; Coloração</h3>
             <p class="servico-desc">Mechas personalizadas, loiros saudáveis, morena iluminada, balayage, ombré hair e coloração global com análise individualizada do tom e da saúde do fio.</p>
             <span class="servico-tag">Especialidade</span>
+            <div class="servico-links">
+              <a href="/mechas-loiros-bh/" class="servico-link">Ver Mechas &amp; Loiros →</a>
+              <a href="/morena-iluminada-bh/" class="servico-link">Ver Morena Iluminada →</a>
+            </div>
           </article>
           <article class="servico-card reveal reveal-delay-1">
             <div class="servico-num">02</div><span class="servico-icon" aria-hidden="true"><i data-lucide="microscope"></i></span>
             <h3 class="servico-name">Tricologia</h3>
             <p class="servico-desc">Diagnóstico capilar e do couro cabeludo, mapeamento de queda, tratamentos específicos para ressecamento, oleosidade e fragilidade dos fios.</p>
             <span class="servico-tag">Especialidade</span>
+            <div class="servico-links">
+              <a href="/tricologia-bh/" class="servico-link">Saiba mais sobre Tricologia →</a>
+            </div>
           </article>
           <article class="servico-card reveal reveal-delay-2">
             <div class="servico-num">03</div><span class="servico-icon" aria-hidden="true"><i data-lucide="sparkles"></i></span>
             <h3 class="servico-name">Unhas de Gel</h3>
             <p class="servico-desc">Aplicação e manutenção de unhas de gel com design personalizado, durabilidade e acabamento impecável para valorizar seu visual completo.</p>
             <span class="servico-tag">Disponível</span>
+            <div class="servico-links">
+              <a href="/unhas-em-gel-bh/" class="servico-link">Ver Unhas &amp; Spa dos Pés →</a>
+            </div>
           </article>
           <article class="servico-card reveal reveal-delay-1">
             <div class="servico-num">04</div><span class="servico-icon" aria-hidden="true"><i data-lucide="wand-2"></i></span>
             <h3 class="servico-name">Maquiagem</h3>
             <p class="servico-desc">Maquiagem profissional para eventos, ensaios, noivas e dia a dia. Técnica precisa para realçar seus traços com leveza e sofisticação.</p>
             <span class="servico-tag">Disponível</span>
+            <div class="servico-links">
+              <a href="/maquiagem-bh/" class="servico-link">Ver Maquiagem em BH →</a>
+            </div>
           </article>
           <article class="servico-card reveal reveal-delay-2">
             <div class="servico-num">05</div><span class="servico-icon" aria-hidden="true"><i data-lucide="droplets"></i></span>
@@ -1398,12 +1435,12 @@
         <div class="footer-col">
           <h4>Serviços</h4>
           <ul>
-            <li><a href="#servicos">Coloração Artística</a></li>
-            <li><a href="#tricologia">Tricologia</a></li>
-            <li><a href="#servicos">Mechas & Luzes</a></li>
-            <li><a href="#servicos">Unhas de Gel</a></li>
-            <li><a href="#servicos">Maquiagem</a></li>
-            <li><a href="#servicos">Tratamentos Capilares</a></li>
+            <li><a href="/mechas-loiros-bh/">Mechas &amp; Loiros em BH</a></li>
+            <li><a href="/morena-iluminada-bh/">Morena Iluminada BH</a></li>
+            <li><a href="/tricologia-bh/">Tricologia Capilar</a></li>
+            <li><a href="/maquiagem-bh/">Maquiagem Profissional</a></li>
+            <li><a href="/unhas-em-gel-bh/">Unhas em Gel &amp; Blindagem</a></li>
+            <li><a href="/blog/">Blog de Cuidados Capilares</a></li>
           </ul>
         </div>
 

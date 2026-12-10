@@ -155,20 +155,38 @@ Responda EXCLUSIVAMENTE com um JSON válido neste formato:
   return await chamarGemini(promptArtigo);
 }
 
+function escolherPaginaServico(slugOuTexto) {
+  const s = String(slugOuTexto || '').toLowerCase();
+  if (/(loiro|mecha|platinad)/.test(s)) {
+    return { href: '/mechas-loiros-bh/', label: 'Conheça nosso serviço de Mechas e Loiros Saudáveis no Funcionários, BH' };
+  }
+  if (/(morena|iluminada|balayage)/.test(s)) {
+    return { href: '/morena-iluminada-bh/', label: 'Conheça nosso serviço de Morena Iluminada no Funcionários, BH' };
+  }
+  if (/(unha|manicure|esmalta|blindagem|fibra|pedicure|podologia|spa-dos-pes)/.test(s)) {
+    return { href: '/unhas-em-gel-bh/', label: 'Conheça nossos serviços de Unhas em Gel, Blindagem e Spa dos Pés em BH' };
+  }
+  if (/(maquiagem|make)/.test(s)) {
+    return { href: '/maquiagem-bh/', label: 'Conheça nosso serviço de Maquiagem Profissional no Funcionários, BH' };
+  }
+  return { href: '/tricologia-bh/', label: 'Conheça nossa Avaliação Tricológica e Tratamentos Capilares em BH' };
+}
+
 function montarPostsRelacionados(pautas, slugAtual) {
   const outros = pautas
     .filter(p => p.status === 'publicado' && p.slug && p.slug !== slugAtual)
     .sort((a, b) => new Date(b.data) - new Date(a.data))
     .slice(0, 3);
   if (outros.length === 0) return '';
+  const servico = escolherPaginaServico(slugAtual);
   const itens = outros
     .map(p => `        <li><a href="/blog/${p.slug}.html">${p.titulo} →</a></li>`)
     .join('\n');
   return `<section class="relacionados" aria-label="Artigos relacionados">
       <h2>Continue lendo no Blog</h2>
       <ul>
+        <li><a href="${servico.href}">${servico.label} →</a></li>
 ${itens}
-        <li><a href="/#servicos">Conheça todos os serviços do IZ Hair Concept no Funcionários, BH →</a></li>
       </ul>
     </section>`;
 }
@@ -444,6 +462,11 @@ function atualizarIndiceESitemap(pautas) {
 
   const paginasFixas = [
     { loc: `${DOMAIN}/`, lastmod: dataHoje, priority: '1.0' },
+    { loc: `${DOMAIN}/mechas-loiros-bh/`, lastmod: dataHoje, priority: '0.9' },
+    { loc: `${DOMAIN}/morena-iluminada-bh/`, lastmod: dataHoje, priority: '0.9' },
+    { loc: `${DOMAIN}/tricologia-bh/`, lastmod: dataHoje, priority: '0.9' },
+    { loc: `${DOMAIN}/maquiagem-bh/`, lastmod: dataHoje, priority: '0.9' },
+    { loc: `${DOMAIN}/unhas-em-gel-bh/`, lastmod: dataHoje, priority: '0.9' },
     { loc: `${DOMAIN}/blog/`, lastmod: dataHoje, priority: '0.8' }
   ];
 

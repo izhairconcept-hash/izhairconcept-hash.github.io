@@ -28,7 +28,12 @@
 - Diagnóstico tricológico e teste de mecha antes de procedimentos químicos para preservar a saúde do cabelo.
 - Atendimento individualizado em ambiente boutique no bairro Funcionários, Belo Horizonte.
 
-## Páginas Principais
-- [Página Inicial — Serviços, Tricologia, Galeria e FAQ](https://izhairconcept.com.br/)
+## Páginas Principais e Serviços
+- [Página Inicial — IZ Hair Concept no Funcionários, BH](https://izhairconcept.com.br/)
+- [Mechas e Loiros Saudáveis no Funcionários, BH](https://izhairconcept.com.br/mechas-loiros-bh/)
+- [Morena Iluminada e Balayage em Belo Horizonte](https://izhairconcept.com.br/morena-iluminada-bh/)
+- [Tricologia e Diagnóstico Capilar em BH](https://izhairconcept.com.br/tricologia-bh/)
+- [Maquiagem Profissional no Funcionários, BH](https://izhairconcept.com.br/maquiagem-bh/)
+- [Unhas em Gel, Fibra de Vidro, Blindagem e Spa dos Pés em BH](https://izhairconcept.com.br/unhas-em-gel-bh/)
 - [Blog IZ Hair Concept — Guias de Cabelo, Loiros, Tricologia e Unhas](https://izhairconcept.com.br/blog/)
 - [Sitemap XML](https://izhairconcept.com.br/sitemap.xml)
