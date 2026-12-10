@@ -6,8 +6,8 @@ const TEMPLATE_PATH = './blog/template-post.html';
 const DOMAIN = 'https://izhairconcept.com.br';
 const MODELOS_FALLBACK = [
   'gemini-3.6-flash',
-  'gemini-flash-latest',
-  'gemini-2.5-flash'
+  'gemini-3-flash-preview',
+  'gemini-flash-latest'
 ];
 
 function esperar(ms) {
@@ -101,8 +101,8 @@ async function gerarNovaPautaInedita(pautasExistentes) {
 Você é o editor-chefe de conteúdo do salão boutique "Iz Hair Concept" (Belo Horizonte - MG).
 Todos os temas planejados anteriormente já foram publicados. Crie UMA nova pauta editorial inédita, sofisticada e útil.
 
-Serviços permitidos: cuidados capilares, coloração, mechas, loiros, morena iluminada, hidratação, nutrição, reconstrução, progressiva sem formol, corte, escova, manicure, pedicure, esmaltação em gel, blindagem, alongamento de unhas e spa dos pés.
-PROIBIDO: Nunca gere temas sobre Dia da Noiva, penteados de noiva, maquiagem ou design de sobrancelhas.
+Serviços permitidos: cuidados capilares, tricologia, coloração, mechas, loiros, morena iluminada, hidratação, nutrição, reconstrução, acidificação, progressiva sem formol, corte, escova, maquiagem profissional, manicure, pedicure, esmaltação em gel, blindagem, alongamento de unhas e spa dos pés.
+PROIBIDO: Nunca gere temas sobre Dia da Noiva exclusivo ou design de sobrancelhas.
 NATURALIDADE EDITORIAL: Escreva como uma revista de beleza de alto padrão. Evite forçar "em BH" ou "no Funcionários" no tema; só mencione Belo Horizonte se houver um motivo real e orgânico (como clima seco, estação do ano ou estilo de vida urbano).
 
 Artigos JÁ PUBLICADOS (NÃO repita estes temas nem variações parecidas):
@@ -155,12 +155,29 @@ Responda EXCLUSIVAMENTE com um JSON válido neste formato:
   return await chamarGemini(promptArtigo);
 }
 
+function montarPostsRelacionados(pautas, slugAtual) {
+  const outros = pautas
+    .filter(p => p.status === 'publicado' && p.slug && p.slug !== slugAtual)
+    .sort((a, b) => new Date(b.data) - new Date(a.data))
+    .slice(0, 3);
+  if (outros.length === 0) return '';
+  const itens = outros
+    .map(p => `        <li><a href="/blog/${p.slug}.html">${p.titulo} →</a></li>`)
+    .join('\n');
+  return `<section class="relacionados" aria-label="Artigos relacionados">
+      <h2>Continue lendo no Blog</h2>
+      <ul>
+${itens}
+        <li><a href="/#servicos">Conheça todos os serviços do IZ Hair Concept no Funcionários, BH →</a></li>
+      </ul>
+    </section>`;
+}
+
 function limparArquivosAntigos(pautas) {
   const arquivosPermitidos = new Set([
     'index.html',
     'template-post.html',
     'pautas.json',
-    'favicon.png',
     ...pautas
       .filter(p => p.status === 'publicado' && p.slug)
       .map(p => `${p.slug}.html`)
@@ -194,9 +211,36 @@ function atualizarIndiceESitemap(pautas) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Blog de Beleza e Cuidados | Iz Hair Concept - Funcionários, BH</title>
-  <meta name="description" content="Dicas de cabelo, unhas e cuidados capilares preparadas pelos especialistas do Iz Hair Concept no bairro Funcionários, Belo Horizonte.">
+  <link rel="icon" type="image/png" href="/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Blog de Cuidados Capilares, Loiros e Tricologia | IZ Hair Concept BH</title>
+  <meta name="description" content="Guias de mechas, loiros, tricologia, tratamentos capilares, maquiagem e unhas em gel por Izabella Miranda no IZ Hair Concept — Funcionários, BH.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="${DOMAIN}/blog/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="${DOMAIN}/blog/">
+  <meta property="og:title" content="Blog IZ Hair Concept | Cuidados Capilares, Mechas e Tricologia em BH">
+  <meta property="og:description" content="Guias práticos preparados por Izabella Miranda e equipe no bairro Funcionários, Belo Horizonte.">
+  <meta property="og:image" content="${DOMAIN}/images/og-image.jpg">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="${DOMAIN}/images/og-image.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Blog IZ Hair Concept",
+    "url": "${DOMAIN}/blog/",
+    "description": "Guias práticos de mechas, loiros, tricologia, tratamentos capilares e unhas em Belo Horizonte.",
+    "inLanguage": "pt-BR",
+    "publisher": {
+      "@type": "BeautySalon",
+      "@id": "${DOMAIN}/#salon",
+      "name": "IZ Hair Concept by Izabella Miranda",
+      "url": "${DOMAIN}/"
+    }
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -400,7 +444,6 @@ function atualizarIndiceESitemap(pautas) {
 
   const paginasFixas = [
     { loc: `${DOMAIN}/`, lastmod: dataHoje, priority: '1.0' },
-    { loc: `${DOMAIN}/wifi/`, lastmod: dataHoje, priority: '0.5' },
     { loc: `${DOMAIN}/blog/`, lastmod: dataHoje, priority: '0.8' }
   ];
 
@@ -427,15 +470,22 @@ ${todasUrls.map(u => `  <url>
 
 async function main() {
   try {
-    if (!API_KEY) {
-      throw new Error('A variável de ambiente GEMINI_API_KEY não está definida.');
-    }
-
     if (!fs.existsSync(PAUTAS_PATH) || !fs.existsSync(TEMPLATE_PATH)) {
       throw new Error('Arquivos blog/pautas.json ou blog/template-post.html não encontrados.');
     }
 
     const pautas = JSON.parse(fs.readFileSync(PAUTAS_PATH, 'utf-8'));
+
+    if (process.argv.includes('--rebuild-index')) {
+      limparArquivosAntigos(pautas);
+      atualizarIndiceESitemap(pautas);
+      console.log('Índice e sitemap reconstruídos com sucesso!');
+      return;
+    }
+
+    if (!API_KEY) {
+      throw new Error('A variável de ambiente GEMINI_API_KEY não está definida.');
+    }
     let proxima = pautas.find(p => p.status === 'pendente');
 
     if (!proxima) {
@@ -460,7 +510,8 @@ async function main() {
       .replaceAll('{{DATA_ISO}}', dataIso)
       .replaceAll('{{RESUMO_DIRETO}}', artigo.resumo_direto)
       .replaceAll('{{CONTEUDO_HTML}}', artigo.conteudo_html)
-      .replaceAll('{{SCHEMA_FAQ}}', faqSchema);
+      .replaceAll('{{SCHEMA_FAQ}}', faqSchema)
+      .replaceAll('{{POSTS_RELACIONADOS}}', montarPostsRelacionados(pautas, slugFinal));
 
     const caminhoArtigo = `./blog/${slugFinal}.html`;
     fs.writeFileSync(caminhoArtigo, html, 'utf-8');

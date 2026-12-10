@@ -40,63 +40,237 @@
     });
   </script>
 
-  <link rel="icon" type="image/png" href="favicon.png?v=1">
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="icon" type="image/png" href="/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script defer src="https://unpkg.com/lucide@latest"></script>
 
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Salão de Beleza no Funcionários BH | IZ Hair Concept – Coloração, Mechas & Tricologia</title>
-  <meta name="description" content="O melhor salão de beleza no bairro Funcionários, Belo Horizonte. Especialista em coloração, tricologia e mechas com Izabella Miranda. Rua Piauí, 1285." />
-  <meta name="keywords" content="salão de beleza BH, coloração cabelo Belo Horizonte, tricologia BH, unhas de gel BH, salão Funcionários BH, cabeleireira BH, mechas BH, loiro BH, Izabella Miranda" />
-  <meta name="author" content="IZ Hair Concept by Izabella Miranda" />
-  <meta name="robots" content="index, follow" />
+  <title>Mechas, Loiros e Tricologia no Funcionários BH | IZ Hair Concept</title>
+  <meta name="description" content="Salão especialista em mechas, loiros, morena iluminada, coloração, tricologia e maquiagem no Funcionários, BH (próximo à Savassi). Rua Piauí, 1285." />
+  <meta name="author" content="Izabella Miranda — IZ Hair Concept" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="https://izhairconcept.com.br/" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://izhairconcept.com.br/" />
-  <meta property="og:title" content="IZ Hair Concept – Salão Premium em BH | Izabella Miranda" />
-  <meta property="og:description" content="Especialista em coloração, tricologia, unhas de gel e maquiagem no bairro Funcionários, Belo Horizonte. Transformações capilares de alta qualidade." />
-  <meta property="og:image" content="https://izhairconcept.com.br/images/logo-iz-hair.png" />
+  <meta property="og:title" content="IZ Hair Concept | Salão de Mechas, Loiros e Tricologia no Funcionários, BH" />
+  <meta property="og:description" content="Salão boutique no Funcionários (próximo à Savassi), BH. Especialista em mechas, loiros saudáveis, morena iluminada, tricologia, maquiagem e unhas em gel." />
+  <meta property="og:image" content="https://izhairconcept.com.br/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="IZ Hair Concept — Mechas, Loiros, Coloração e Tricologia no Funcionários, Belo Horizonte" />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:site_name" content="IZ Hair Concept" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="IZ Hair Concept – Salão Premium em BH" />
-  <meta name="twitter:description" content="Especialista em coloração, tricologia e transformações capilares em Belo Horizonte." />
+  <meta name="twitter:title" content="IZ Hair Concept | Mechas, Loiros e Tricologia no Funcionários, BH" />
+  <meta name="twitter:description" content="Salão especialista em loiros, morena iluminada, coloração artística, tricologia e maquiagem no Funcionários, Belo Horizonte." />
   <meta name="twitter:image" content="https://izhairconcept.com.br/images/og-image.jpg" />
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "BeautySalon",
-    "name": "IZ Hair Concept by Izabella Miranda",
-    "image": "https://izhairconcept.com.br/images/og-image.jpg",
-    "description": "Salão de beleza premium especializado em coloração, tricologia, unhas de gel e maquiagem no bairro Funcionários, Belo Horizonte.",
-    "url": "https://izhairconcept.com.br",
-    "telephone": "+55-31-99255-5714",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Rua Piauí, 1285",
-      "addressLocality": "Belo Horizonte",
-      "addressRegion": "MG",
-      "postalCode": "30150-320",
-      "addressCountry": "BR"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": -19.9327,
-      "longitude": -43.9312
-    },
-    "openingHoursSpecification": [
+    "@graph": [
       {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-        "opens": "09:00",
-        "closes": "19:00"
+        "@type": ["BeautySalon", "HairSalon"],
+        "@id": "https://izhairconcept.com.br/#salon",
+        "name": "IZ Hair Concept by Izabella Miranda",
+        "alternateName": ["IZ Hair Concept", "Iz Hair Concept BH"],
+        "description": "Salão de beleza boutique no bairro Funcionários (próximo à Savassi), em Belo Horizonte. Especialista em mechas, loiros saudáveis, morena iluminada, coloração artística, tricologia capilar, tratamentos, maquiagem profissional e unhas em gel sob o comando de Izabella Miranda.",
+        "url": "https://izhairconcept.com.br/",
+        "logo": "https://izhairconcept.com.br/images/logo-iz-hair.png",
+        "image": [
+          "https://izhairconcept.com.br/images/og-image.jpg",
+          "https://izhairconcept.com.br/images/loiro-premium-funcionarios.JPG",
+          "https://izhairconcept.com.br/images/izabella-miranda-especialista.JPG"
+        ],
+        "telephone": "+55-31-99255-5714",
+        "priceRange": "$$",
+        "currenciesAccepted": "BRL",
+        "paymentAccepted": "Pix, Cartão de Crédito, Cartão de Débito, Dinheiro",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Piauí, 1285",
+          "addressLocality": "Belo Horizonte",
+          "addressRegion": "MG",
+          "postalCode": "30150-323",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -19.9327,
+          "longitude": -43.9312
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=Iz+Hair+Concept+Belo+Horizonte&query_place_id=ChIJdfcFBj2ZpgARpCJAiGMjte4",
+        "areaServed": [
+          { "@type": "Place", "name": "Funcionários, Belo Horizonte - MG" },
+          { "@type": "Place", "name": "Savassi, Belo Horizonte - MG" },
+          { "@type": "Place", "name": "Lourdes, Belo Horizonte - MG" },
+          { "@type": "Place", "name": "Serra, Belo Horizonte - MG" },
+          { "@type": "Place", "name": "Sion, Belo Horizonte - MG" },
+          { "@type": "City", "name": "Belo Horizonte" }
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "09:00",
+            "closes": "19:00"
+          }
+        ],
+        "founder": {
+          "@id": "https://izhairconcept.com.br/#izabella-miranda"
+        },
+        "sameAs": [
+          "https://www.instagram.com/izhairconcept/",
+          "https://www.instagram.com/izabellamirandabeauty/",
+          "https://www.google.com/maps/search/?api=1&query=Iz+Hair+Concept+Belo+Horizonte&query_place_id=ChIJdfcFBj2ZpgARpCJAiGMjte4"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Serviços IZ Hair Concept",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Mechas, Loiros e Morena Iluminada",
+                "description": "Mechas personalizadas, loiros saudáveis, balayage, ombré hair, morena iluminada e correção de cor com proteção tricológica da fibra capilar."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Coloração Artística e Ruivos",
+                "description": "Coloração global, design de cor e tons ruivos personalizados com diagnóstico prévio dos fios."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Tricologia e Diagnóstico Capilar",
+                "description": "Avaliação científica do couro cabeludo e da fibra capilar, protocolos para queda, oleosidade, porosidade e recuperação pós-química."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Tratamentos Capilares e Cronograma",
+                "description": "Hidratação profunda, nutrição, reconstrução, acidificação capilar e alinhamento térmico sem formol."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Corte Feminino e Finalização",
+                "description": "Corte feminino personalizado, escova modelada e finalização de longa duração."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Maquiagem Profissional",
+                "description": "Maquiagem social para eventos, ensaios, festas e noivas com acabamento sofisticado."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Unhas em Gel, Blindagem e Spa dos Pés",
+                "description": "Alongamento em gel e fibra de vidro, esmaltação em gel, blindagem de unhas naturais, manicure, pedicure e spa dos pés."
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://izhairconcept.com.br/#izabella-miranda",
+        "name": "Izabella Miranda",
+        "jobTitle": "Cabeleireira Especialista em Mechas, Colorimetria e Tricologista",
+        "description": "Fundadora do IZ Hair Concept em Belo Horizonte, com mais de 15 anos de experiência em coloração artística, mechas loiras, morena iluminada e tricologia capilar.",
+        "image": "https://izhairconcept.com.br/images/izabella-miranda-especialista.JPG",
+        "url": "https://izhairconcept.com.br/#sobre",
+        "worksFor": {
+          "@id": "https://izhairconcept.com.br/#salon"
+        },
+        "sameAs": [
+          "https://www.instagram.com/izabellamirandabeauty/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://izhairconcept.com.br/#website",
+        "url": "https://izhairconcept.com.br/",
+        "name": "IZ Hair Concept",
+        "publisher": {
+          "@id": "https://izhairconcept.com.br/#salon"
+        },
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://izhairconcept.com.br/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Onde fica o salão IZ Hair Concept em Belo Horizonte?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O IZ Hair Concept fica na Rua Piauí, 1285, no bairro Funcionários, em Belo Horizonte (MG), CEP 30150-323 — a poucos minutos da Savassi e da região Centro-Sul."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é o horário de funcionamento do IZ Hair Concept?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Atendemos de terça a sábado, das 09h às 19h. Fechamos aos domingos e segundas-feiras. Os atendimentos são personalizados e realizados com horário agendado."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funcionam as mechas, loiros e morena iluminada sem danificar o cabelo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Antes de qualquer descoloração ou coloração, Izabella Miranda realiza uma análise tricológica e teste de mecha para avaliar a saúde e a elasticidade do fio. O clareamento é personalizado com protocolos de proteção e tratamento pós-química para preservar brilho, maciez e integridade capilar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O salão faz avaliação tricológica para queda ou cabelo danificado?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Realizamos diagnóstico tricológico do couro cabeludo e da fibra capilar para identificar causas de queda, oleosidade, caspa, porosidade e danos por química, montando um protocolo personalizado em salão e orientação de home care."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Além de cabelo, quais outros serviços o IZ Hair Concept oferece?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Além de mechas, loiros, morena iluminada, coloração, tricologia, tratamentos, corte e escova, oferecemos maquiagem profissional para eventos e noivas, unhas em gel, alongamento em fibra de vidro, blindagem, esmaltação em gel, manicure, pedicure e spa dos pés."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como agendar horário no IZ Hair Concept?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Você pode agendar diretamente pelo WhatsApp (31) 99255-5714 ou pelo formulário de agendamento desta página, informando o serviço desejado para receber um atendimento personalizado."
+            }
+          }
+        ]
       }
-    ],
-    "priceRange": "$$"
+    ]
   }
   </script>
 
@@ -135,10 +309,16 @@
     }
 
     /* Adicionado apenas para corrigir a proporção das imagens */
+    .sobre-img-placeholder picture, .galeria-item picture, .placeholder-img picture {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
     .sobre-img-placeholder img, .galeria-item img, .placeholder-img img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      display: block;
     }
 
     /* ── SCROLLBAR ── */
@@ -672,6 +852,50 @@
     .info-value { font-size: 0.9rem; line-height: 1.6; }
 
     /* ============================================================
+        FAQ (PERGUNTAS FREQUENTES)
+    ============================================================ */
+    #faq { background: var(--cream); }
+    .faq-header { max-width: 680px; margin-bottom: 56px; }
+    .faq-list { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .faq-item {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 28px 32px;
+      transition: border-color 0.3s;
+    }
+    .faq-item[open] { border-color: var(--gold); }
+    .faq-item summary {
+      font-family: var(--ff-display);
+      font-size: 1.35rem;
+      font-weight: 500;
+      color: var(--charcoal);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after {
+      content: '+';
+      font-family: var(--ff-body);
+      font-size: 1.2rem;
+      color: var(--gold);
+      flex-shrink: 0;
+      transition: transform 0.25s;
+    }
+    .faq-item[open] summary::after { content: '−'; }
+    .faq-item p {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+      line-height: 1.75;
+      color: var(--mid);
+    }
+
+    /* ============================================================
         FOOTER
     ============================================================ */
     footer { background: var(--charcoal); color: var(--warm-white); padding: 100px 0 40px; }
@@ -752,6 +976,7 @@
       .servicos-header { flex-direction: column; align-items: flex-start; gap: 20px; }
       .servicos-grid { grid-template-columns: 1fr; }
       .depo-grid { grid-template-columns: 1fr; }
+      .faq-list { grid-template-columns: 1fr; }
       .agendar-info { grid-template-columns: 1fr; gap: 30px; }
       .lead-form-card { padding: 32px 20px; }
       .wa-float { bottom: 20px; right: 16px; padding: 12px 18px; font-size: 0.8rem; }
@@ -811,7 +1036,7 @@
           <a href="#agendar">Agendar</a>
           <a href="https://wa.me/5531992555714?text=Olá!%20Gostaria%20de%20agendar%20um%20horário%20na%20IZ%20Hair%20Concept.%20Vi%20seu%20site%20oficial." class="nav-cta" target="_blank" rel="noopener">AGENDAR HORÁRIO AGORA</a>
         </div>
-        <button class="hamburger" id="hamburger-btn"><span></span><span></span><span></span></button>
+        <button class="hamburger" id="hamburger-btn" aria-label="Abrir menu de navegação"><span></span><span></span><span></span></button>
       </nav>
     </div>
     <div class="mobile-menu" id="mobile-menu">
@@ -833,12 +1058,12 @@
       <div class="hero-content">
         
         <div class="hero-logo-wrapper" style="margin-bottom: 35px; text-align: left;">
-            <img src="images/logo-iz-hair.png" alt="IZ Hair Concept Logo" style="width: 400px; height: auto; display: block;">
+            <img src="images/logo-iz-hair.png" alt="IZ Hair Concept by Izabella Miranda — Salão no Funcionários BH" width="400" height="400" fetchpriority="high" decoding="async" style="width: 400px; height: auto; display: block;">
         </div>
 
-        <p class="hero-eyebrow">Expertise em Fios</p>
-        <h1>A arte da <em>cor</em> e o cuidado da <em>ciência</em>.</h1>
-        <p class="hero-desc">Coloração artística, tricologia avançada e transformações capilares de alto padrão. Por Izabella Miranda, especialista em cor e saúde capilar em Belo Horizonte.</p>
+        <p class="hero-eyebrow">Funcionários · Belo Horizonte · Próximo à Savassi</p>
+        <h1>A arte das <em>mechas</em> e a ciência da <em>tricologia</em> em BH.</h1>
+        <p class="hero-desc">Salão boutique especializado em loiros saudáveis, morena iluminada, coloração artística, tricologia avançada, maquiagem e unhas em gel. Comandado por Izabella Miranda no bairro Funcionários, Belo Horizonte.</p>
         <div class="hero-actions">
           <a href="#agendar" class="btn-primary">AGENDAR HORÁRIO AGORA</a>
           <a href="#servicos" class="btn-ghost">Ver serviços</a>
@@ -854,8 +1079,11 @@
       <div class="container">
         <div class="sobre-grid">
           <div class="sobre-img-wrap reveal">
-            <div class="sobre-img-placeholder" style="cursor: pointer;" onclick="openImage('images/izabella-miranda-especialista.JPG')">
-              <img src="images/izabella-miranda-especialista.JPG" alt="Izabella Miranda, cabeleireira e tricologista em BH" onerror="this.style.display='none'; this.parentNode.classList.add('placeholder-active');">
+            <div class="sobre-img-placeholder" style="cursor: pointer;" onclick="openImage('images/izabella-miranda-especialista.webp')">
+              <picture>
+                <source srcset="images/izabella-miranda-especialista.webp" type="image/webp">
+                <img src="images/izabella-miranda-especialista.JPG" alt="Izabella Miranda, cabeleireira especialista em mechas e tricologista em BH" width="932" height="1400" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentNode.parentNode.classList.add('placeholder-active');">
+              </picture>
             </div>
             <div class="sobre-frame"></div>
             <div class="sobre-accent"></div>
@@ -887,8 +1115,8 @@
         <div class="servicos-grid">
           <article class="servico-card reveal">
             <div class="servico-num">01</div><span class="servico-icon" aria-hidden="true"><i data-lucide="palette"></i></span>
-            <h3 class="servico-name">Coloração Artística</h3>
-            <p class="servico-desc">Mechas, luzes, balayage, ombré hair e coloração global com análise individualizada do tom e das necessidades do fio. Resultados naturais e vibrantes.</p>
+            <h3 class="servico-name">Mechas, Loiros &amp; Coloração</h3>
+            <p class="servico-desc">Mechas personalizadas, loiros saudáveis, morena iluminada, balayage, ombré hair e coloração global com análise individualizada do tom e da saúde do fio.</p>
             <span class="servico-tag">Especialidade</span>
           </article>
           <article class="servico-card reveal reveal-delay-1">
@@ -918,7 +1146,7 @@
           <article class="servico-card reveal reveal-delay-3">
             <div class="servico-num">06</div><span class="servico-icon" aria-hidden="true"><i data-lucide="scissors"></i></span>
             <h3 class="servico-name">Corte & Finalização</h3>
-            <p class="servico-desc">Corte feminino personalizado respeitando o formato do rosto e o estilo de vida de cada cliente, com finalização que valoriza o movemento natural.</p>
+            <p class="servico-desc">Corte feminino personalizado respeitando o formato do rosto e o estilo de vida de cada cliente, com finalização que valoriza o movimento natural.</p>
             <span class="servico-tag">Disponível</span>
           </article>
         </div>
@@ -945,7 +1173,7 @@
             <p class="trico-quote">"Antes de colorir, eu <em>cuido.</em> Antes de transformar, eu <em>escuto.</em> O resultado vem de um diagnóstico honesto."</p>
             <p class="trico-author">— Izabella Miranda, Cabeleireira & Tricologista</p>
             <div style="margin-top:40px;padding-top:36px;border-top:1px solid rgba(201,169,110,0.15);">
-              <p style="font-size:0.8rem;color:var(--muted);line-height:1.8;margin-bottom:24px;">Seu cabelo merece um olhar técnico antes de qualquer procedimento. Agende uma avaliação triológica.</p>
+              <p style="font-size:0.8rem;color:var(--muted);line-height:1.8;margin-bottom:24px;">Seu cabelo merece um olhar técnico antes de qualquer procedimento. Agende uma avaliação tricológica.</p>
               <a href="https://wa.me/5531992555714?text=Olá!%20Gostaria%20de%20agendar%20uma%20avaliação%20tricológica%20na%20IZ%20Hair%20Concept.%20Vi%20seu%20site%20oficial." class="btn-primary" target="_blank" rel="noopener" style="font-size:0.68rem;">Agendar Avaliação</a>
             </div>
           </div>
@@ -984,9 +1212,11 @@
                 <label for="servico">Serviço de Interesse</label>
                 <select id="servico" name="servico" required>
                   <option value="">Selecione uma opção</option>
-                  <option value="Coloração/Mechas">Coloração ou Mechas</option>
+                  <option value="Coloração/Mechas">Mechas, Loiros ou Coloração</option>
+                  <option value="Morena Iluminada">Morena Iluminada</option>
                   <option value="Tricologia/Tratamento">Tricologia ou Tratamento</option>
                   <option value="Corte/Escova">Corte ou Escova</option>
+                  <option value="Maquiagem">Maquiagem Profissional</option>
                   <option value="Unhas de Gel">Unhas de Gel</option>
                   <option value="Outros">Outros Serviços</option>
                 </select>
@@ -1004,42 +1234,57 @@
         <div class="galeria-header reveal">
           <p class="section-eyebrow">Transformações</p>
           <h2 id="galeria-titulo">Resultados que <em>falam por si</em></h2>
-          <p style="font-size:0.85rem;color:var(--muted);margin-top:12px;">Cada foto é uma história de cuidado e transformation</p>
+          <p style="font-size:0.85rem;color:var(--muted);margin-top:12px;">Cada foto é uma história de cuidado e transformação</p>
         </div>
 
         <div class="galeria-grid" role="list" aria-label="Galeria de transformações capilares">
 
-          <div class="galeria-item reveal" role="listitem" onclick="openImage('images/loiro-premium-funcionarios.JPG')">
+          <div class="galeria-item reveal" role="listitem" onclick="openImage('images/loiro-premium-funcionarios.webp')">
             <div class="placeholder-img" data-label="Coloração">
-              <img src="images/loiro-premium-funcionarios.JPG" alt="Loiro Signature Premium BH">
+              <picture>
+                <source srcset="images/loiro-premium-funcionarios.webp" type="image/webp">
+                <img src="images/loiro-premium-funcionarios.JPG" alt="Loiro Signature Premium no bairro Funcionários BH" width="788" height="1400" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="galeria-overlay"><span>Loiro Iluminado</span></div>
           </div>
 
-          <div class="galeria-item reveal reveal-delay-1" role="listitem" onclick="openImage('images/mechas-loiras-saudaveis.JPG')">
+          <div class="galeria-item reveal reveal-delay-1" role="listitem" onclick="openImage('images/mechas-loiras-saudaveis.webp')">
             <div class="placeholder-img" data-label="Mechas">
-              <img src="images/mechas-loiras-saudaveis.JPG" alt="Mechas Loiras Saudáveis e Brilhantes">
+              <picture>
+                <source srcset="images/mechas-loiras-saudaveis.webp" type="image/webp">
+                <img src="images/mechas-loiras-saudaveis.JPG" alt="Mechas Loiras Saudáveis e Brilhantes em Belo Horizonte" width="794" height="1400" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="galeria-overlay"><span>Loiros</span></div>
           </div>
 
-          <div class="galeria-item reveal reveal-delay-2" role="listitem" onclick="openImage('images/morena-iluminada-bh.JPG')">
+          <div class="galeria-item reveal reveal-delay-2" role="listitem" onclick="openImage('images/morena-iluminada-bh.webp')">
             <div class="placeholder-img" data-label="Balayage">
-              <img src="images/morena-iluminada-bh.JPG" alt="Morena Iluminada BH Sofisticada">
+              <picture>
+                <source srcset="images/morena-iluminada-bh.webp" type="image/webp">
+                <img src="images/morena-iluminada-bh.JPG" alt="Morena Iluminada BH Sofisticada no Funcionários" width="787" height="1400" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="galeria-overlay"><span>Morena Iluminada</span></div>
           </div>
 
-          <div class="galeria-item reveal reveal-delay-1" role="listitem" onclick="openImage('images/coloracao-ruivo-concept.JPG')">
+          <div class="galeria-item reveal reveal-delay-1" role="listitem" onclick="openImage('images/coloracao-ruivo-concept.webp')">
             <div class="placeholder-img" data-label="Ombré">
-              <img src="images/coloracao-ruivo-concept.JPG" alt="Ruivo Concept e Design de Cor">
+              <picture>
+                <source srcset="images/coloracao-ruivo-concept.webp" type="image/webp">
+                <img src="images/coloracao-ruivo-concept.JPG" alt="Ruivo Concept e Design de Cor no IZ Hair Concept BH" width="787" height="1400" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="galeria-overlay"><span>Ruivos</span></div>
           </div>
 
-          <div class="galeria-item reveal reveal-delay-2" role="listitem" onclick="openImage('images/maquiagem-social-premium.JPG')">
+          <div class="galeria-item reveal reveal-delay-2" role="listitem" onclick="openImage('images/maquiagem-social-premium.webp')">
             <div class="placeholder-img" data-label="Cor">
-              <img src="images/maquiagem-social-premium.JPG" alt="Maquiagem Social de Luxo BH">
+              <picture>
+                <source srcset="images/maquiagem-social-premium.webp" type="image/webp">
+                <img src="images/maquiagem-social-premium.JPG" alt="Maquiagem Social Profissional no Funcionários BH" width="903" height="1400" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="galeria-overlay"><span>Maquiagem</span></div>
           </div>
@@ -1096,6 +1341,41 @@
       </div>
     </section>
 
+    <section id="faq">
+      <div class="container">
+        <div class="faq-header reveal">
+          <p class="section-eyebrow">Dúvidas Frequentes</p>
+          <h2>Perguntas sobre o <em>IZ Hair Concept</em></h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal" open>
+            <summary>Onde fica o salão IZ Hair Concept em Belo Horizonte?</summary>
+            <p>Estamos na <strong>Rua Piauí, 1285, bairro Funcionários, Belo Horizonte – MG (CEP 30150-323)</strong>, a poucos minutos da Savassi e com fácil acesso pela região Centro-Sul.</p>
+          </details>
+          <details class="faq-item reveal reveal-delay-1" open>
+            <summary>Qual é o horário de funcionamento do salão?</summary>
+            <p>Funcionamos de <strong>terça a sábado, das 09h às 19h</strong> (fechado aos domingos e segundas-feiras). Os atendimentos são individualizados e com horário agendado.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Como funcionam as mechas, loiros e morena iluminada sem danificar o cabelo?</summary>
+            <p>Antes de qualquer clareamento ou coloração, Izabella Miranda realiza análise tricológica e teste de mecha para avaliar a resistência dos fios, combinando proteção da fibra e tratamento pós-química.</p>
+          </details>
+          <details class="faq-item reveal reveal-delay-1">
+            <summary>Vocês fazem avaliação tricológica para queda ou fios danificados?</summary>
+            <p>Sim. Fazemos diagnóstico completo do couro cabeludo e da haste capilar para tratar queda, oleosidade, porosidade e danos por química, com protocolo em salão e rotina de home care.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Além de cabelo, quais outros serviços vocês oferecem?</summary>
+            <p>Além de mechas, loiros, morena iluminada, coloração, tricologia, tratamentos, corte e escova, oferecemos <strong>maquiagem profissional</strong>, unhas em gel, alongamento em fibra de vidro, blindagem, manicure, pedicure e spa dos pés.</p>
+          </details>
+          <details class="faq-item reveal reveal-delay-1">
+            <summary>Como agendar um horário?</summary>
+            <p>Basta enviar uma mensagem pelo <strong>WhatsApp (31) 99255-5714</strong> ou preencher o formulário acima para falar direto com a nossa equipe e escolher o melhor horário.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer>
@@ -1128,21 +1408,22 @@
         </div>
 
         <div class="footer-col">
-          <h4>Localização</h4>
+          <h4>Localização &amp; Horário</h4>
           <address>
-            R. Piauí, 1285<br>
-            Funcionários<br>
-            Belo Horizonte – MG<br>30150-323<br><br>
-            <a href="https://wa.me/5531992555714" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">(31) 9 9255-5714</a><br>
-            <a href="https://maps.google.com/?q=Rua+Piauí+1285+Funcionários+Belo+Horizonte" target="_blank" rel="noopener" style="color:var(--muted);font-size:0.75rem;">Ver no Google Maps →</a>
+            R. Piauí, 1285 – Funcionários<br>
+            Belo Horizonte – MG · 30150-323<br><br>
+            Terça a Sábado: 09h às 19h<br>
+            Domingo e Segunda: Fechado<br><br>
+            <a href="https://wa.me/5531992555714" target="_blank" rel="noopener" style="color:var(--gold);text-decoration:none;">(31) 99255-5714</a><br>
+            <a href="https://www.google.com/maps/search/?api=1&query=Iz+Hair+Concept+Belo+Horizonte&query_place_id=ChIJdfcFBj2ZpgARpCJAiGMjte4" target="_blank" rel="noopener" style="color:var(--muted);font-size:0.75rem;">Ver no Google Maps →</a>
           </address>
         </div>
 
       </div>
 
       <div class="footer-bottom">
-        <p>© 2025 IZ Hair Concept by Izabella Miranda. Todos os direitos reservados.</p>
-        <p>Desenvolvido com ♥ em Belo Horizonte</p>
+        <p>© 2026 IZ Hair Concept by Izabella Miranda. Todos os direitos reservados.</p>
+        <p><a href="/blog/" style="color:inherit;text-decoration:none;">Blog de Cuidados Capilares</a> · Belo Horizonte, MG</p>
       </div>
     </div>
   </footer>
@@ -1157,8 +1438,12 @@ aria-label="Fale com especialista agora">
   </a>
 
   <script>
-    // Ativação dos ícones Lucide
-    lucide.createIcons();
+    // Ativação dos ícones Lucide (compatível com script defer)
+    document.addEventListener("DOMContentLoaded", () => {
+      if (window.lucide && typeof window.lucide.createIcons === "function") {
+        window.lucide.createIcons();
+      }
+    });
 
     // ── Header scroll ──
     const header = document.getElementById("site-header");
@@ -1198,69 +1483,39 @@ aria-label="Fale com especialista agora">
       });
     });
 
-    // Form Integration
+    // Form Integration — envio direto para WhatsApp com rastreamento GA4 + Google Ads
     const leadForm = document.getElementById("lead-form");
     const statusMsg = document.getElementById("form-status");
     const submitBtn = document.getElementById("submit-btn");
 
-    leadForm.addEventListener("submit", async (e) => {
+    leadForm.addEventListener("submit", (e) => {
       e.preventDefault();
-      
-      const formData = {
-        nome: document.getElementById("nome").value,
-        telefone: document.getElementById("telefone").value,
-        servico: document.getElementById("servico").value,
-        origem: "Site Oficial - Form Principal",
-        data: new Date().toLocaleString("pt-BR")
-      };
+
+      const nome = document.getElementById("nome").value.trim();
+      const telefone = document.getElementById("telefone").value.trim();
+      const servico = document.getElementById("servico").value;
 
       // Disparo do evento de conversão do formulário para Analytics e Ads
       if (typeof gtag === 'function') {
         gtag('event', 'generate_lead', {
           'event_category': 'Engagement',
           'event_label': 'Lead Form Submission',
-          'service_selected': formData.servico
+          'service_selected': servico
         });
         dispararConversaoAds('Formulario Site');
       }
 
-      // URL REAL DO GOOGLE APPS SCRIPT (SUBSTITUA PELA SUA URL REAL)
-      const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz_9z_0X_0X_0X_0X_0X_0X_0X_0X_0X_0X/exec"; 
+      const waMsg = encodeURIComponent(`Olá! Sou ${nome} (WhatsApp: ${telefone}) e quero agendar ${servico}. Você tem horário disponível? Vi o site oficial da IZ Hair Concept.`);
+      const waUrl = `https://wa.me/5531992555714?text=${waMsg}`;
 
-      try {
-        submitBtn.disabled = true;
-        submitBtn.innerText = "Enviando seus dados...";
-        statusMsg.style.color = "#C9A96E";
-        statusMsg.innerText = "Processando sua solicitação...";
+      submitBtn.disabled = true;
+      submitBtn.innerText = "Abrindo WhatsApp...";
+      statusMsg.style.color = "#25D366";
+      statusMsg.innerHTML = `Perfeito! Redirecionando para o WhatsApp... <a href="${waUrl}" style="color:var(--gold-dark);text-decoration:underline;">Clique aqui se não abrir automaticamente</a>.`;
 
-        // Envio para Google Sheets via Apps Script
-        await fetch(SCRIPT_URL, {
-          method: "POST",
-          mode: "no-cors", // Necessário para Google Apps Script
-          cache: "no-cache",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(formData)
-        });
-
-        // Sucesso
-        statusMsg.style.color = "#25D366";
-        statusMsg.innerText = "Perfeito! Redirecionando para o WhatsApp...";
-        
-        // Redirecionamento Automático
-        const waMsg = encodeURIComponent(`Olá! Sou ${formData.nome} e quero agendar ${formData.servico}. Você tem horário disponível hoje ou amanhã? Vi seu site oficial.`);
-        const waUrl = `https://wa.me/5531992555714?text=${waMsg}`;
-        
-        setTimeout(() => {
-          window.location.href = waUrl;
-        }, 1500);
-
-      } catch (error) {
-        console.error("Erro:", error);
-        statusMsg.style.color = "#e63946";
-        statusMsg.innerText = "Ocorreu um erro técnico. Por favor, use o botão flutuante do WhatsApp para agendar diretamente.";
-        submitBtn.disabled = false;
-        submitBtn.innerText = "TENTAR NOVAMENTE";
-      }
+      setTimeout(() => {
+        window.location.href = waUrl;
+      }, 450);
     });
 
     // ============================================================

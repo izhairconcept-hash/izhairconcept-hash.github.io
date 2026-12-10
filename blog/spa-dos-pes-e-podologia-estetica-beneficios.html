@@ -3,9 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alívio e Elegância: Benefícios do Spa dos Pés e Podologia | Iz Hair Concept</title>
+  <link rel="icon" type="image/png" href="/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Alívio e Elegância: Benefícios do Spa dos Pés e Podologia | IZ Hair Concept</title>
   <meta name="description" content="Descubra os benefícios do spa dos pés e podologia estética no Iz Hair Concept, no bairro Funcionários, BH. Renove o conforto dos seus passos.">
+  <meta name="author" content="Izabella Miranda — IZ Hair Concept">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://izhairconcept.com.br/blog/spa-dos-pes-e-podologia-estetica-beneficios.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://izhairconcept.com.br/blog/spa-dos-pes-e-podologia-estetica-beneficios.html">
+  <meta property="og:title" content="Alívio e Elegância: Benefícios do Spa dos Pés e Podologia | IZ Hair Concept">
+  <meta property="og:description" content="Descubra os benefícios do spa dos pés e podologia estética no Iz Hair Concept, no bairro Funcionários, BH. Renove o conforto dos seus passos.">
+  <meta property="og:image" content="https://izhairconcept.com.br/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="IZ Hair Concept">
+  <meta property="article:published_time" content="2026-12-04">
+  <meta property="article:author" content="Izabella Miranda">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alívio e Elegância: Benefícios do Spa dos Pés e Podologia | IZ Hair Concept">
+  <meta name="twitter:description" content="Descubra os benefícios do spa dos pés e podologia estética no Iz Hair Concept, no bairro Funcionários, BH. Renove o conforto dos seus passos.">
+  <meta name="twitter:image" content="https://izhairconcept.com.br/images/og-image.jpg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -18,35 +40,81 @@
     gtag('js', new Date());
     gtag('config', 'G-ZLC9N89TR8');
     gtag('config', 'AW-18556249023');
+
+    function dispararConversaoAds(origem) {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18556249023/u-_eCKfXvrodEL_Hp5BF',
+        'value': 1.0,
+        'currency': 'BRL',
+        'transport_type': 'beacon'
+      });
+      gtag('event', 'whatsapp_click', {
+        'event_category': 'Blog Engagement',
+        'event_label': origem,
+        'transport_type': 'beacon'
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('a[href*="wa.me"]').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          dispararConversaoAds('Blog: ' + document.title);
+        });
+      });
+    });
   </script>
 
-  <!-- Schema.org Article + FAQ -->
+  <!-- Schema.org Article + Breadcrumb + FAQ -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "BlogPosting",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://izhairconcept.com.br/blog/spa-dos-pes-e-podologia-estetica-beneficios.html"
+        },
         "headline": "Alívio e Elegância: Benefícios do Spa dos Pés e Podologia",
         "description": "Descubra os benefícios do spa dos pés e podologia estética no Iz Hair Concept, no bairro Funcionários, BH. Renove o conforto dos seus passos.",
+        "image": "https://izhairconcept.com.br/images/og-image.jpg",
         "datePublished": "2026-12-04",
         "dateModified": "2026-12-04",
+        "inLanguage": "pt-BR",
         "author": {
-          "@type": "Organization",
-          "name": "Iz Hair Concept",
-          "url": "https://izhairconcept.com.br"
+          "@type": "Person",
+          "@id": "https://izhairconcept.com.br/#izabella-miranda",
+          "name": "Izabella Miranda",
+          "jobTitle": "Cabeleireira Especialista em Mechas, Colorimetria e Tricologista",
+          "url": "https://izhairconcept.com.br/#sobre"
         },
         "publisher": {
           "@type": "BeautySalon",
-          "name": "Iz Hair Concept",
+          "@id": "https://izhairconcept.com.br/#salon",
+          "name": "IZ Hair Concept by Izabella Miranda",
+          "url": "https://izhairconcept.com.br/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://izhairconcept.com.br/images/logo-iz-hair.png"
+          },
+          "telephone": "+55-31-99255-5714",
           "address": {
             "@type": "PostalAddress",
             "streetAddress": "Rua Piauí, 1285",
             "addressLocality": "Belo Horizonte",
             "addressRegion": "MG",
+            "postalCode": "30150-323",
             "addressCountry": "BR"
           }
         }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://izhairconcept.com.br/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://izhairconcept.com.br/blog/" },
+          { "@type": "ListItem", "position": 3, "name": "Alívio e Elegância: Benefícios do Spa dos Pés e Podologia", "item": "https://izhairconcept.com.br/blog/spa-dos-pes-e-podologia-estetica-beneficios.html" }
+        ]
       },
       {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qual é a diferença entre pedicure tradicional e podologia estética com spa dos pés?","acceptedAnswer":{"@type":"Answer","text":"A pedicure tradicional foca no embelezamento superficial das unhas. A podologia estética trata da saúde da pele e unhas com biossegurança e precisão, enquanto o spa dos pés proporciona hidratação profunda, esfoliação e massagem para alívio muscular."}},{"@type":"Question","name":"Com que frequência quem usa salto alto deve fazer o ritual?","acceptedAnswer":{"@type":"Answer","text":"O recomendado é realizar o ritual a cada 15 a 21 dias para prevenir calosidades, manter a hidratação cutânea e aliviar os pontos de pressão contínuos."}},{"@type":"Question","name":"O spa dos pés ajuda a aliviar o inchaço nas pernas?","acceptedAnswer":{"@type":"Answer","text":"Sim. A esfoliação aliada à massagem relaxante e reflexologia estimula a circulação sanguínea e linfática, promovendo sensação imediata de leveza e reduzindo a retenção de líquidos."}}]}
     ]
@@ -220,6 +288,38 @@
       transform: translateY(-2px);
     }
 
+    .breadcrumb {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+    .breadcrumb a { color: var(--gold); text-decoration: none; }
+    .breadcrumb a:hover { text-decoration: underline; }
+
+    .relacionados {
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+    .relacionados h2 {
+      font-family: var(--ff-display);
+      font-size: 1.7rem;
+      color: var(--gold-light);
+      margin-bottom: 1.2rem;
+    }
+    .relacionados ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+    .relacionados a {
+      color: var(--warm-white);
+      text-decoration: none;
+      display: block;
+      padding: 0.9rem 1.1rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: rgba(61, 53, 48, 0.25);
+      transition: border-color 0.25s, color 0.25s;
+    }
+    .relacionados a:hover { border-color: var(--gold); color: var(--gold-light); }
+
     footer {
       border-top: 1px solid var(--border);
       text-align: center;
@@ -240,7 +340,10 @@
   </header>
 
   <main>
-    <span class="meta-data">Publicado em 2026-12-04 • Funcionários, BH</span>
+    <nav class="breadcrumb" aria-label="Navegação estrutural">
+      <a href="/">Início</a> › <a href="/blog/">Blog</a> › <span>Alívio e Elegância: Benefícios do Spa dos Pés e Podologia</span>
+    </nav>
+    <span class="meta-data">Por Izabella Miranda • Publicado em 2026-12-04 • Funcionários, BH</span>
     <h1>Alívio e Elegância: Benefícios do Spa dos Pés e Podologia</h1>
 
     <div class="resumo-box">
@@ -253,13 +356,23 @@
 
     <section class="cta-box">
       <h2>Agende sua Avaliação Personalizada</h2>
-      <p>Visite o Iz Hair Concept na Rua Piauí, 1285 — Funcionários, Belo Horizonte (próximo à Savassi).</p>
+      <p>Visite o IZ Hair Concept na Rua Piauí, 1285 — Funcionários, Belo Horizonte (próximo à Savassi). Terça a Sábado, das 09h às 19h.</p>
       <a href="https://wa.me/5531992555714?text=Ol%C3%A1!%20Li%20um%20artigo%20no%20blog%20do%20Iz%20Hair%20Concept%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." class="btn-whatsapp" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+    </section>
+
+    <section class="relacionados" aria-label="Artigos relacionados">
+      <h2>Continue lendo no Blog</h2>
+      <ul>
+        <li><a href="/blog/acidificacao-capilar-segredo-ph-equilibrado-fios-selados.html">Acidificação Capilar: O Segredo do pH Equilibrado e Fios Selados →</a></li>
+        <li><a href="/blog/loiro-impecavel-como-evitar-o-amarelado-e-manter-o-brilho.html">Loiro Impecável: Como Evitar o Amarelado e Manter o Brilho →</a></li>
+        <li><a href="/blog/escova-modelada-duradoura-efeito-salao.html">O Segredo da Escova Modelada Duradoura com Brilho de Salão →</a></li>
+        <li><a href="/#servicos">Conheça todos os serviços do IZ Hair Concept no Funcionários, BH →</a></li>
+      </ul>
     </section>
   </main>
 
   <footer>
-    <p>Iz Hair Concept — Rua Piauí, 1285, Funcionários, Belo Horizonte - MG</p>
+    <p>IZ Hair Concept by Izabella Miranda — Rua Piauí, 1285, Funcionários, Belo Horizonte – MG · CEP 30150-323 · Terça a Sábado, 09h às 19h</p>
   </footer>
 </body>
 </html>
