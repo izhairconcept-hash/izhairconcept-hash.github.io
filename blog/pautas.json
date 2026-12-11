@@ -111,9 +111,13 @@
   },
   {
     "id": 12,
-    "status": "pendente",
+    "status": "publicado",
     "tema": "Correção de Cor e Decapagem: Como Remover Pigmento Escuro e Neutralizar Reflexos Sem Danificar a Fibra",
-    "keyword": "correcao de cor cabelo funcionarios bh"
+    "keyword": "correcao de cor cabelo funcionarios bh",
+    "slug": "correcao-de-cor-decapagem-saudavel-cabelo",
+    "titulo": "A Arte da Correção de Cor: Decapagem Saudável e Fios Intactos",
+    "resumo": "A correção de cor com decapagem exige conhecimento em biologia capilar e química avançada para remover pigmentos escuros e neutralizar reflexos indesejados. O segredo para manter a fibra saudável está na avaliação da elasticidade, no uso de tecnologia plex e no tratamento de reconstrução durante todo o procedimento.",
+    "data": "2026-12-11"
   },
   {
     "id": 13,
