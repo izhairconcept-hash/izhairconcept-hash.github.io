@@ -14,6 +14,28 @@
       gtag('js', new Date());
       gtag('config', 'G-ZLC9N89TR8');
       gtag('config', 'AW-18556249023');
+
+      function dispararConversaoAds(origem) {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-18556249023/u-_eCKfXvrodEL_Hp5BF',
+          'value': 1.0,
+          'currency': 'BRL',
+          'transport_type': 'beacon'
+        });
+        gtag('event', 'whatsapp_click', {
+          'event_category': 'Links Page Engagement',
+          'event_label': origem,
+          'transport_type': 'beacon'
+        });
+      }
+
+      document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('a[href*="wa.me"]').forEach(function(btn) {
+          btn.addEventListener('click', function() {
+            dispararConversaoAds(btn.innerText.trim() || 'Links: WhatsApp');
+          });
+        });
+      });
     </script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
@@ -164,7 +186,7 @@
             <i class="fas fa-user-plus"></i> SALVAR NA AGENDA
         </a>
 
-        <a href="https://wa.me/5531992555714?text=Olá%20Izzy,%20gostaria%20de%20agendar%20um%20horário" class="btn" target="_blank" rel="noopener noreferrer">
+        <a href="https://wa.me/5531992555714?text=Ol%C3%A1%20Izzy%2C%20gostaria%20de%20agendar%20um%20hor%C3%A1rio" class="btn" target="_blank" rel="noopener noreferrer">
             <span><i class="fab fa-whatsapp"></i> Agendamento (Izzy AI)</span>
             <i class="fas fa-chevron-right"></i>
         </a>

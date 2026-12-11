@@ -256,7 +256,12 @@ function atualizarIndiceESitemap(pautas) {
       "@id": "${DOMAIN}/#salon",
       "name": "IZ Hair Concept by Izabella Miranda",
       "url": "${DOMAIN}/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "${DOMAIN}/images/logo-iz-hair.png"
+      },
       "telephone": "+55-31-99255-5714",
+      "priceRange": "$$",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Rua Piauí, 1285 - Funcionários",
@@ -264,7 +269,22 @@ function atualizarIndiceESitemap(pautas) {
         "addressRegion": "MG",
         "postalCode": "30150-323",
         "addressCountry": "BR"
-      }
+      },
+      "areaServed": [
+        { "@type": "Place", "name": "Funcionários, Belo Horizonte - MG" },
+        { "@type": "Place", "name": "Savassi, Belo Horizonte - MG" },
+        { "@type": "Place", "name": "Lourdes, Belo Horizonte - MG" },
+        { "@type": "Place", "name": "Serra, Belo Horizonte - MG" },
+        { "@type": "City", "name": "Belo Horizonte" }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "09:00",
+          "closes": "19:00"
+        }
+      ]
     }
   }
   </script>
