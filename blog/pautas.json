@@ -121,9 +121,13 @@
   },
   {
     "id": 13,
-    "status": "pendente",
+    "status": "publicado",
     "tema": "Maquiagem Social para Eventos Noturnos: Técnicas de Fixação de Pele e Harmonização com Visagismo",
-    "keyword": "maquiagem social funcionarios bh"
+    "keyword": "maquiagem social funcionarios bh",
+    "slug": "maquiagem-social-noturna-fixacao-visagismo-bh",
+    "titulo": "Maquiagem Noturna Espetacular: Visagismo e Fixação Perfeita",
+    "resumo": "A maquiagem social noturna combina técnicas avançadas de preparação de pele, blindagem e selagem para garantir alta durabilidade sob luzes e climas variados. Aliada ao visagismo, a produção valoriza os traços naturais da mulher, harmonizando tom de pele, formato do rosto e o estilo do evento com elegância e sofisticação.",
+    "data": "2026-12-16"
   },
   {
     "id": 14,
