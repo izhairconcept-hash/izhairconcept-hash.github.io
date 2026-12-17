@@ -131,9 +131,13 @@
   },
   {
     "id": 14,
-    "status": "pendente",
+    "status": "publicado",
     "tema": "Visagismo no Corte Feminino: Como Dar Encorpamento e Estrutura a Fios Finos e Sem Volume",
-    "keyword": "corte feminino visagismo bh"
+    "keyword": "corte feminino visagismo bh",
+    "slug": "visagismo-corte-feminino-fios-finos-volume",
+    "titulo": "Segredos do Visagismo: Como Dar Volume aos Fios Finos",
+    "resumo": "O visagismo no corte feminino para fios finos combina a análise das proporções faciais com técnicas geométricas de desconexão e camadas estratégicas. Em vez de desfiar, o especialista cria bases sólidas e peso nas extremidades, proporcionando balanço, densidade visual e estrutura natural aos cabelos sem volume.",
+    "data": "2026-12-17"
   },
   {
     "id": 15,
