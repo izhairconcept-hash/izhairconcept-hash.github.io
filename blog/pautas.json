@@ -141,9 +141,13 @@
   },
   {
     "id": 15,
-    "status": "pendente",
+    "status": "publicado",
     "tema": "Tricologia Capilar: Diagnóstico do Couro Cabeludo para Tratar Oleosidade e Queda na Rotina da Centro-Sul",
-    "keyword": "tricologia capilar belo horizonte"
+    "keyword": "tricologia capilar belo horizonte",
+    "slug": "tricologia-capilar-couro-cabeludo-oleosidade-queda-bh",
+    "titulo": "Equilíbrio Capilar: Tricologia Contra Oleosidade e Queda",
+    "resumo": "A tricologia capilar é a ciência que investiga a saúde do couro cabeludo e dos fios. Através de diagnósticos precisos com microcâmeras, é possível identificar as causas exatas da queda acentuada e do excesso de oleosidade — que costumam se intensificar com as variações climáticas da região Centro-Sul —, devolvendo a vitalidade capilar com terapias personalizadas.",
+    "data": "2026-12-22"
   },
   {
     "id": 16,
