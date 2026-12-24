@@ -151,9 +151,13 @@
   },
   {
     "id": 16,
-    "status": "pendente",
+    "status": "publicado",
     "tema": "Transição do Preto Apagado ao Loiro Mel: Diagnóstico de Colorimetria e Teste de Mecha",
-    "keyword": "correcao de cor preto para loiro bh"
+    "keyword": "correcao de cor preto para loiro bh",
+    "slug": "transicao-preto-para-loiro-mel-diagnostico-teste-de-mecha",
+    "titulo": "Do Preto Apagado ao Loiro Mel: O Ritual da Transição Segura",
+    "resumo": "A transição do cabelo preto para o loiro mel exige diagnóstico minucioso de colorimetria e teste de mecha prévio para avaliar a resistência dos fios. O processo gradual remove pigmentos escuros sem comprometer a fibra capilar, garantindo uma tonalidade iluminada, sofisticada e extremamente saudável.",
+    "data": "2026-12-24"
   },
   {
     "id": 17,
