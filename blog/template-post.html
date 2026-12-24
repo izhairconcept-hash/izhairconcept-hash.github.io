@@ -89,7 +89,7 @@
           "url": "https://izhairconcept.com.br/#sobre"
         },
         "publisher": {
-          "@type": "BeautySalon",
+          "@type": ["BeautySalon", "HairSalon"],
           "@id": "https://izhairconcept.com.br/#salon",
           "name": "IZ Hair Concept by Izabella Miranda",
           "url": "https://izhairconcept.com.br/",
@@ -100,7 +100,7 @@
           "telephone": "+55-31-99255-5714",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Rua Piauí, 1285",
+            "streetAddress": "Rua Piauí, 1285 - Funcionários",
             "addressLocality": "Belo Horizonte",
             "addressRegion": "MG",
             "postalCode": "30150-323",
@@ -246,6 +246,9 @@
     article li { margin-bottom: 0.6rem; }
 
     article strong { color: var(--gold-light); font-weight: 500; }
+
+    article a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; transition: color 0.25s; }
+    article a:hover { color: var(--gold-light); }
 
     .cta-box {
       margin-top: 3.5rem;
