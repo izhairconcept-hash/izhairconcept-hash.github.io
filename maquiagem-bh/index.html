@@ -60,7 +60,7 @@
   <meta name="twitter:image" content="https://izhairconcept.com.br/images/og-image.jpg" />
 
   <script type="application/ld+json">
-  {
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -83,7 +83,7 @@
         "priceRange": "$$",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Rua Piauí, 1285",
+          "streetAddress": "Rua Piauí, 1285 - Funcionários",
           "addressLocality": "Belo Horizonte",
           "addressRegion": "MG",
           "postalCode": "30150-323",
@@ -102,7 +102,19 @@
             "opens": "09:00",
             "closes": "19:00"
           }
-        ]
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "reviewCount": "52",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -19.9327,
+          "longitude": -43.9312
+        }
       },
       "areaServed": [
         {
@@ -116,6 +128,14 @@
         {
           "@type": "Place",
           "name": "Lourdes, Belo Horizonte - MG"
+        },
+        {
+          "@type": "Place",
+          "name": "Serra, Belo Horizonte - MG"
+        },
+        {
+          "@type": "Place",
+          "name": "Sion, Belo Horizonte - MG"
         },
         {
           "@type": "City",
@@ -393,6 +413,13 @@
     .faq-item[open] summary::after { content: '−'; }
     .faq-item p { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 0.92rem; color: var(--mid); }
 
+    
+    .local-band { background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .local-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; }
+    .local-points { list-style: none; margin: 20px 0 28px; display: grid; gap: 10px; font-size: 0.92rem; color: var(--mid); }
+    .local-map { border: 1px solid var(--border); overflow: hidden; height: 340px; background: var(--warm-white); }
+    .local-map iframe { width: 100%; height: 100%; border: 0; display: block; }
+
     /* Related & Internal Links */
     .links-band { background: var(--warm-white); }
     .links-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
@@ -426,7 +453,7 @@
     @media (max-width: 900px) {
       .nav-links { display: none; }
       .hamburger { display: flex; }
-      .hero-grid, .tech-grid, .highlights-grid, .faq-list, .links-grid { grid-template-columns: 1fr; gap: 32px; }
+      .hero-grid, .tech-grid, .highlights-grid, .faq-list, .links-grid, .local-grid { grid-template-columns: 1fr; gap: 32px; }
       section { padding: 64px 0; }
       .service-hero { padding: 40px 0 64px; }
       .wa-float { bottom: 16px; right: 16px; padding: 12px 18px; font-size: 0.8rem; }
@@ -455,7 +482,10 @@
       <a href="/">Início</a>
       <a href="/mechas-loiros-bh/">Mechas &amp; Loiros</a>
       <a href="/morena-iluminada-bh/">Morena Iluminada</a>
-      <a href="/tricologia-bh/">Tricologia</a>
+      <a href="/coloracao-ruivos-bh/">Coloração &amp; Ruivos</a>
+      <a href="/corte-escova-bh/">Corte &amp; Escova</a>
+      <a href="/alinhamento-tratamentos-bh/">Alinhamento &amp; Tratamentos</a>
+      <a href="/tricologia-bh/">Tricologia &amp; Terapia Capilar</a>
       <a href="/maquiagem-bh/">Maquiagem</a>
       <a href="/unhas-em-gel-bh/">Unhas em Gel</a>
       <a href="/blog/">Blog</a>
@@ -473,12 +503,13 @@
           <div>
             <p class="eyebrow">Beleza para Eventos · Funcionários, BH</p>
             <h1><em>Maquiagem profissional</em> no Funcionários, BH.</h1>
-            <p class="hero-lead">Produção sofisticada para casamentos, madrinhas, formaturas, festas corporativas, ensaios fotográficos e noivas. Pele luminosa, acabamento impecável de longa duração e opção de cabelo + maquiagem no mesmo horário na Rua Piauí, 1285.</p>
+            <p class="hero-lead">Produção sofisticada para casamentos, madrinhas, formaturas, festas corporativas e ensaios fotográficos. Pele luminosa, acabamento impecável de longa duração e opção de cabelo + maquiagem no mesmo horário na Rua Piauí, 1285 - Funcionários.</p>
             <div class="hero-actions">
               <a href="https://wa.me/5531992555714?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20de%20Maquiagem%20Profissional%20no%20site%20da%20IZ%20Hair%20Concept%20e%20gostaria%20de%20consultar%20hor%C3%A1rios%20dispon%C3%ADveis." class="btn-primary" target="_blank" rel="noopener">Reservar Horário de Maquiagem</a>
               <a href="#faq" class="btn-ghost">Tirar Dúvidas</a>
             </div>
             <div class="hero-meta-strip">
+              <span>★ 5,0 no Google (52 avaliações)</span>
               <span>📍 Rua Piauí, 1285 · Funcionários, BH</span>
               <span>🕘 Terça a Sábado · 09h às 19h</span>
             </div>
@@ -536,7 +567,7 @@
               <li>Maquiagem Social para Casamentos, Madrinhas e Convidadas</li>
               <li>Maquiagem para Formaturas, Bailes e Festas de Gala em Belo Horizonte</li>
               <li>Maquiagem para Ensaios Fotográficos, Corporativo e Posicionamento de Imagem</li>
-              <li>Maquiagem para Noivas e Pré-Wedding com teste personalizado sob agendamento</li>
+              <li>Maquiagem para Eventos Diurnos, Coquetéis e Jantares com acabamento natural</li>
               <li>Pele Glow, Classic Glam, Olho Esfumado Elegante ou Beleza Natural (Clean Beauty)</li>
               <li>Combinação com Escova Modelada, Babyliss ou Finalização Profissional no salão</li>
             </ul>
@@ -584,6 +615,28 @@
       </div>
     </section>
 
+
+    <section class="local-band" id="localizacao">
+      <div class="container">
+        <div class="local-grid">
+          <div>
+            <p class="section-eyebrow">Como Chegar · Região Centro-Sul BH</p>
+            <h2>Fácil acesso no <em>Funcionários</em>, ao lado da Savassi</h2>
+            <p style="color:var(--muted);font-size:0.95rem;">Atendimento reservado na Rua Piauí, 1285, a poucos minutos da Praça da Savassi, Lourdes, Serra e Sion.</p>
+            <ul class="local-points">
+              <li><strong>Endereço oficial:</strong> Rua Piauí, 1285 - Funcionários, Belo Horizonte - MG, CEP 30150-323</li>
+              <li><strong>Avaliação:</strong> ★ 5,0 / 5,0 no Google (52 avaliações verificadas)</li>
+              <li><strong>Horário:</strong> Terça a Sábado, das 09h às 19h (atendimento com hora marcada)</li>
+            </ul>
+            <a href="https://www.google.com/maps/search/?api=1&query=Iz+Hair+Concept+Belo+Horizonte&query_place_id=ChIJdfcFBj2ZpgARpCJAiGMjte4" class="btn-primary" target="_blank" rel="noopener">Abrir Rota no Google Maps</a>
+          </div>
+          <div class="local-map">
+            <iframe title="Mapa do IZ Hair Concept — Rua Piauí, 1285 - Funcionários, Belo Horizonte" src="https://www.google.com/maps?q=IZ+Hair+Concept+Rua+Piau%C3%AD+1285+Funcion%C3%A1rios+Belo+Horizonte+MG&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="links-band">
       <div class="container">
         <div class="links-grid">
@@ -600,7 +653,10 @@
             <ul class="link-list">
               <li><a href="/mechas-loiros-bh/">Mechas, Loiros Saudáveis e Correção de Cor →</a></li>
               <li><a href="/morena-iluminada-bh/">Morena Iluminada e Balayage Personalizada →</a></li>
-              <li><a href="/tricologia-bh/">Tricologia e Diagnóstico Capilar Personalizado →</a></li>
+              <li><a href="/coloracao-ruivos-bh/">Coloração, Ruivos e Cobertura de Brancos →</a></li>
+              <li><a href="/corte-escova-bh/">Corte Feminino com Visagismo e Escova Modelada →</a></li>
+              <li><a href="/alinhamento-tratamentos-bh/">Alinhamento Sem Formol, Botox e Tratamentos →</a></li>
+              <li><a href="/tricologia-bh/">Tricologia e Terapia Capilar em BH →</a></li>
               <li><a href="/unhas-em-gel-bh/">Unhas em Gel, Fibra de Vidro, Blindagem e Spa dos Pés →</a></li>
             </ul>
           </div>
@@ -612,7 +668,7 @@
       <div class="container">
         <p class="section-eyebrow" style="color:var(--gold);">Agende sua Experiência</p>
         <h2>Pronta para agendar <em>Maquiagem</em>?</h2>
-        <p>Fale diretamente com a equipe do IZ Hair Concept pelo WhatsApp. Estamos na Rua Piauí, 1285 — Funcionários, Belo Horizonte (CEP 30150-323), de terça a sábado, das 09h às 19h.</p>
+        <p>Fale diretamente com a equipe do IZ Hair Concept pelo WhatsApp. Estamos na Rua Piauí, 1285 - Funcionários, Belo Horizonte (CEP 30150-323), de terça a sábado, das 09h às 19h.</p>
         <a href="https://wa.me/5531992555714?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20de%20Maquiagem%20Profissional%20no%20site%20da%20IZ%20Hair%20Concept%20e%20gostaria%20de%20consultar%20hor%C3%A1rios%20dispon%C3%ADveis." class="btn-primary" target="_blank" rel="noopener">Reservar Horário de Maquiagem</a>
       </div>
     </section>
@@ -621,7 +677,7 @@
   <footer>
     <div class="container">
       <div class="footer-inner">
-        <p>© 2026 IZ Hair Concept by Izabella Miranda · Rua Piauí, 1285, Funcionários, Belo Horizonte – MG · CEP 30150-323</p>
+        <p>© 2026 IZ Hair Concept by Izabella Miranda · Rua Piauí, 1285 - Funcionários, Belo Horizonte – MG · CEP 30150-323</p>
         <p><a href="/">Página Inicial</a> · <a href="/blog/">Blog</a> · <a href="https://www.google.com/maps/search/?api=1&query=Iz+Hair+Concept+Belo+Horizonte&query_place_id=ChIJdfcFBj2ZpgARpCJAiGMjte4" target="_blank" rel="noopener">Google Maps</a></p>
       </div>
     </div>
